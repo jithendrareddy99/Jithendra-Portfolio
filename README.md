@@ -1,30 +1,23 @@
-# Jithendra-Portfolio
+# Jithendra Reddy — Developer Portfolio
 
-🚀 Jithendra Reddy | Personal Portfolio
-A modern, responsive and interactive personal portfolio website showcasing my technical skills, projects, certifications and professional background as a Java Full-Stack Developer. Built using HTML, CSS and JavaScript, this portfolio features a space-themed interface, smooth animations and interactive elements designed to provide an engaging user experience across different devices.
-✨ Features
-- Responsive design for desktop, tablet and mobile devices
-- Animated space background with moving stars
-- Interactive liquid hover effect on profile photo
-- Dynamic typing animation
-- Custom JR logo
-- Interactive project previews
-- Downloadable résumé
-- Certification verification links
-- LinkedIn, GitHub and direct contact integration
-🛠️ Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- CSS Animations
-- HTML5 Canvas
-- Responsive Web Design
-💻 Featured Projects
-- Airline Seat Reservation System – A Core Java application for checking seat availability and managing reservations.
-- E-Commerce Male Fashion – A responsive shopping website featuring product listings, dynamic cart functionality and modern UI design.
-🎯 Objective
-To showcase my software development skills, creativity and practical project experience while exploring opportunities as a Java Full-Stack Developer.
-🤝 Connect With Me
-- GitHub
-- LinkedIn
-- Email
+A responsive static portfolio built with HTML, CSS, and vanilla JavaScript.
+
+## Run locally
+
+Open `index.html` in a modern browser. No package installation or build is required.
+
+## Project structure
+
+- `index.html` — page content and sections
+- `style.css` — layout, responsive styles and visual effects
+- `script.js` — typing, project demos, animated background, and liquid portrait animation
+- `assets/` — logo, profile photo, resume PDF and project images
+
+## Publish on GitHub
+
+1. Create a repository for the portfolio.
+2. Upload **the contents** of this ZIP (including the complete assets directory) to the root of the repository.
+3. Commit the files. For a GitHub Pages site, configure Pages to deploy from the main branch and root folder.
+4. Open the published URL after deployment and test navigation, links, résumé download, and the portrait animation.
+
+Before publishing, review the resume and contact details and make sure you intend to make all included materials public.
